@@ -4,8 +4,22 @@
 ## 2.comparison
 
 transfer learning & multitask learning：多任务学习强调同时学习多个任务，迁移学习更关注目标任务，源任务与目标任务不是平等关注对待的
-## 3.notation
+## 3.definition
 
 domain：域D，由特征空间X和边缘分布P(X)组成
 
-task：任务T，由标签空间Y和目标预测函数f()组成
+task：任务T，由标签空间Y和目标预测函数f()（条件分布P(Y|X))组成
+
+transfer learning：给定源域Ds和源任务Ts，目标域Dt和目标任务Tt，利用Ds和Ts提升ft()，其中Ds!=Dt或Ts!=Tt
+
+domain不同情况：特征空间不同；特征空间相同但边缘分布不同
+
+task不同情况：标签空间不同；条件分布不同
+
+迁移过程：when to transfer(何时迁移，是否适合迁移->负迁移)；what to transfer(哪部分特征迁移，哪部分不迁移)；how to transfer(如何迁移，具体算法)
+## 4.categorization
+### homogeneous transfer learning
+1) inductive transfer learning
+
+
+### heterogeneous transfer learning
