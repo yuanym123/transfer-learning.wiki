@@ -38,3 +38,10 @@ task不同情况：标签空间不同；条件分布不同
 
 4) relational knowledge transfer learning：假设源域和目标域中数据之间的某些关系是相似的。 因此，要传递的知识就是数据之间的关系。
 ### heterogeneous transfer learning
+## 5.approach
+
+inductive transfer learning
+
+1) instance approach: TrAdaBoost，源域和目标域的特征空间和标签空间相同，数据分布不同
+
+2) feature approach：
