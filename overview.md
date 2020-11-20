@@ -59,3 +59,6 @@ transductive transfer learning
 unsupervised transfer learning
 
 1) feature approach：Self-taught clustering (STC)(用于聚类)，transferred discriminative analysis (TDA)(用于降维)
+## 6.future research
+
+负迁移，异构迁移，应用(NLP，推荐，社交网络等)
