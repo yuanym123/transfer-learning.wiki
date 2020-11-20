@@ -36,7 +36,7 @@ task不同情况：标签空间不同；条件分布不同
 
 3) parameter transfer learning：假设源任务和目标任务共享模型的超参数的某些参数或先前的分布。传输的知识被编码为共享参数或优先级。 
 
-4) relational knowledge transfer learning：假设源域和目标域中数据之间的某些关系是相似的。 因此，要传递的知识就是数据之间的关系。
+4) relational knowledge transfer learning：假设源域和目标域中数据之间的某些关系是相似的。数据不是独立同分布的，并且可以由多种关系表示，例如网络数据和社交网络数据。 因此，要传递的知识就是数据之间的关系。
 ### heterogeneous transfer learning
 ## 5.approach
 
@@ -44,4 +44,18 @@ inductive transfer learning
 
 1) instance approach: TrAdaBoost，源域和目标域的特征空间和标签空间相同，数据分布不同
 
-2) feature approach：
+2) feature approach：稀疏特征学习，流式学习
+
+3) parameter approach：正则化框架，分层贝叶斯框架，将多任务学习方法修改loss权重参数应用(扩大目标域loss的权重，减少其他的loss权重)
+
+4) relational approach：TAMAR(利用马尔可夫网络MLN传递知识。是一个两阶段算法。第一步，基于加权伪对数似然度量（WPLL），构造从源MLN到目标域的映射。第二步，通过FORTE算法对目标域中的映射结构进行修正。修改后的MLN可用作目标领域中进行推理或推理的关系模型)
+
+transductive transfer learning
+
+1) instance approach：基于重要性采样，利用Ps(X)/Pt(X)假期，KMM，KLIEP
+
+2) feature approach：SCL
+
+unsupervised transfer learning
+
+1) feature approach：Self-taught clustering (STC)(用于聚类)，transferred discriminative analysis (TDA)(用于降维)
