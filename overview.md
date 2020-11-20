@@ -18,9 +18,7 @@ task不同情况：标签空间不同；条件分布不同
 
 迁移过程：when to transfer(何时迁移，是否适合迁移->负迁移)；what to transfer(哪部分特征迁移，哪部分不迁移)；how to transfer(如何迁移，具体算法)
 ## 4.categorization
-### homogeneous transfer learning
-
-根据定义可分为三大类：
+### 根据定义可分为三大类：
 
 1) inductive transfer learning：Ts!=Tt，目标域要求有标签。源域有标签数据时类似多任务学习，没有标签数据时类似self-taught learning setting
 
@@ -28,25 +26,30 @@ task不同情况：标签空间不同；条件分布不同
 
 3) unsupervised transfer learning：Ts!=Tt，源域和目标域都没有标签，
 
-根据what to transfer可分为四大类：
+### 根据what to transfer可分为四大类：
 
 1) instance-based transfer learning：假设源域中的某些数据部分可以通过重新加权重用于目标域中的学习。实例重加权和重要性采样是两种主要技术。
 
-2) feature-representation transfer learning：直观想法是学习目标域的“良好”特征表示。用于跨域传输的知识被编码为学习的特征表示。
+2) feature-representation transfer learning：直观想法是学习目标域的“良好”特征表示。用于跨域传输的知识被编码为学习的特征表示。有对称特征映射和非对称特征映射
 
 3) parameter transfer learning：假设源任务和目标任务共享模型的超参数的某些参数或先前的分布。传输的知识被编码为共享参数或优先级。 
 
 4) relational knowledge transfer learning：假设源域和目标域中数据之间的某些关系是相似的。数据不是独立同分布的，并且可以由多种关系表示，例如网络数据和社交网络数据。 因此，要传递的知识就是数据之间的关系。
-### heterogeneous transfer learning
+### 根据特征空间可分为两大类：
+
+1) homogeneous transfer learning：特征空间相同
+
+2) heterogeneous transfer learning：特征空间不同
+
 ## 5.approach
 
 inductive transfer learning
 
 1) instance approach: TrAdaBoost，源域和目标域的特征空间和标签空间相同，数据分布不同
 
-2) feature approach：稀疏特征学习，流式学习
+2) feature approach：稀疏特征学习，流式学习。FAM(非对称映射)
 
-3) parameter approach：正则化框架，分层贝叶斯框架，将多任务学习方法修改loss权重参数应用(扩大目标域loss的权重，减少其他的loss权重)
+3) parameter approach：正则化框架，分层贝叶斯框架，将多任务学习方法修改loss权重参数应用(扩大目标域loss的权重，减少其他的loss权重)。CP-MDA(对齐条件分布)
 
 4) relational approach：TAMAR(利用马尔可夫网络MLN传递知识。是一个两阶段算法。第一步，基于加权伪对数似然度量（WPLL），构造从源MLN到目标域的映射。第二步，通过FORTE算法对目标域中的映射结构进行修正。修改后的MLN可用作目标领域中进行推理或推理的关系模型)
 
@@ -54,11 +57,19 @@ transductive transfer learning
 
 1) instance approach：基于重要性采样，利用Ps(X)/Pt(X)假期，KMM，KLIEP
 
-2) feature approach：SCL
+2) feature approach：SCL，DTMKL(非对称映射)，JDA
 
 unsupervised transfer learning
 
 1) feature approach：Self-taught clustering (STC)(用于聚类)，transferred discriminative analysis (TDA)(用于降维)
+
+homogeneous transfer learning
+
+多数通过对齐边缘分布，或对齐条件分布，或同时对齐边缘分布和条件分布
+
+heterogeneous transfer learning
+
+大多数异构转移学习解决方案都集中在假设域分布相同的前提下，将源域和目标域的输入空间对齐。如果域分布不相等，则需要进一步的域适应步骤。
 ## 6.future research
 
 负迁移，异构迁移，应用(NLP，推荐，社交网络等)
