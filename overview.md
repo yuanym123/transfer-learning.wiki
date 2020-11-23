@@ -42,8 +42,7 @@ task不同情况：标签空间不同；条件分布不同
 2) heterogeneous transfer learning：特征空间不同，分为对称方法(将源域和目标域映射到公共特征空间)和非对称方法(将一个域的特征空间映射到另一个域的特征空间)
 
 ## 5.approach
-
-inductive transfer learning
+### inductive transfer learning
 
 1) instance approach: TrAdaBoost，源域和目标域的特征空间和标签空间相同，数据分布不同
 
@@ -52,8 +51,7 @@ inductive transfer learning
 3) parameter approach：正则化框架，分层贝叶斯框架，将多任务学习方法修改loss权重参数应用(扩大目标域loss的权重，减少其他的loss权重)。CP-MDA(对齐条件分布)，MMKT(多源域)
 
 4) relational approach：TAMAR(利用马尔可夫网络MLN传递知识。是一个两阶段算法。第一步，基于加权伪对数似然度量（WPLL），构造从源MLN到目标域的映射。第二步，通过FORTE算法对目标域中的映射结构进行修正。修改后的MLN可用作目标领域中进行推理或推理的关系模型)
-
-transductive transfer learning
+### transductive transfer learning
 
 1) instance approach：基于重要性采样，利用Ps(X)/Pt(X)假期，KMM，KLIEP
 
@@ -62,18 +60,16 @@ transductive transfer learning
 3) parameter approach：DSM(多源域，负迁移)
 
 4) relational approach: RAP
-
-unsupervised transfer learning
+### unsupervised transfer learning
 
 1) feature approach：Self-taught clustering (STC)(用于聚类)，transferred discriminative analysis (TDA)(用于降维)
-
-heterogeneous transfer learning
+### heterogeneous transfer learning
 
 大多数异构转移学习解决方案都集中在假设域分布相同的前提下，将源域和目标域的输入空间对齐。如果域分布不相等，则需要进一步的域适应步骤。
 
-symmetric heterogeneous approach：CLSCL(有标源域+无标目标域，跨语言分类)，HeMap(特征空间不同+边缘分布不同+标签空间不同，有标源域+有标目标域)，DAMA(多有标源域+有标目标域)，HTLIC(无标源域+有标目标域)，TTI(text2image)，HFA(有标源域+有标目标域)，SHFA(有标源域+有标目标域)
+1) symmetric heterogeneous approach：CLSCL(有标源域+无标目标域，跨语言分类)，HeMap(特征空间不同+边缘分布不同+标签空间不同，有标源域+有标目标域)，DAMA(多有标源域+有标目标域)，HTLIC(无标源域+有标目标域)，TTI(text2image)，HFA(有标源域+有标目标域)，SHFA(有标源域+有标目标域)
 
-asymmetric heterogeneous approach：
+2) asymmetric heterogeneous approach：ARC-t(有标源域+有标目标域)，MOMAP(多有标源域+有标目标域)，SHFR(有标源域+有标目标域)，HDP(有标源域+无标目标域)，HHTL(有标源域+无标目标域)
 ## 6.future research
 
 负迁移，异构迁移，应用(NLP，推荐，社交网络等)
