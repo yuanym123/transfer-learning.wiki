@@ -67,9 +67,11 @@ task不同情况：标签空间不同；条件分布不同
 
 大多数异构转移学习解决方案都集中在假设域分布相同的前提下，将源域和目标域的输入空间对齐。如果域分布不相等，则需要进一步的域适应步骤。
 
-1) symmetric heterogeneous approach：CLSCL(有标源域+无标目标域，跨语言分类)，HeMap(特征空间不同+边缘分布不同+标签空间不同，有标源域+有标目标域)，DAMA(多有标源域+有标目标域)，HTLIC(无标源域+有标目标域)，TTI(text2image)，HFA(有标源域+有标目标域)，SHFA(有标源域+有标目标域)
+1) symmetric heterogeneous approach：CLSCL(有标源域+无标目标域，跨语言分类)，HeMap(特征空间不同+边缘分布不同+标签空间不同，有标源域+有标目标域)，DAMA(多有标源域+有标目标域)，HTLIC(无标源域+有标目标域)，TTI(text2image)，HFA(有标源域+有标目标域)，SHFA(有标源域+有标目标域)，CDLS(有标源域+有标目标域，学习跨域landmark)，IDL(有标源域+有标目标域，在线学习)，Proactive HTL(有标源域+有标目标域，标签空间不同)，SCP-ECOC(有标源域+有标目标域，多分类)，HDANA(有标源域+有标目标域，神经网络)，CT-SVM(有标源域+无标目标域，模式识别，核CCA)，HDCC(有标源域+无标目标域，video应用，CCA做映射)，RIG/GLG(有标源域+无标目标域)
 
-2) asymmetric heterogeneous approach：ARC-t(有标源域+有标目标域)，MOMAP(多有标源域+有标目标域)，SHFR(有标源域+有标目标域)，HDP(有标源域+无标目标域)，HHTL(有标源域+无标目标域)
+2) asymmetric heterogeneous approach：ARC-t(有标源域+有标目标域)，MOMAP(多有标源域+有标目标域)，SHFR(有标源域+有标目标域)，HDP(有标源域+无标目标域)，HHTL(有标源域+无标目标域)，TLRisk(有标源域+有标目标域)，SSKMDA(有标源域+有标目标域，核方法，基于实例)，MMDT(有标源域+有标目标域，图像多分类)，FSR(有标源域+有标/无标目标域，利用metafeature)
+
+3) other approach：COTL(在线学习，有标源域+有标目标域)，SHDA-RF(有标源域+有标目标域，随机森林模型，标签空间建立联系)，CT-Learn(多有标源域+有标目标域，要求共现数据，马尔可夫随机游走)，TNT(有标源域+有标目标域，神经网络)，FuzzyTL(有标源域+无标目标域，模糊学习，智能环境应用)，HTLIC(无标源域+有标目标域，二分图，图像分类)，aPLSA(无标源域+无标目标域，图像聚类)，DCN(预训练方法，判断域之间的相似度)
 ## 6.future research
 
 负迁移，异构迁移，应用(NLP，推荐，社交网络等)
