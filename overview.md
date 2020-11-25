@@ -22,7 +22,7 @@ task不同情况：标签空间不同；条件分布不同
 
 1) inductive transfer learning：Ts!=Tt，目标域要求有标签。源域有标签数据时类似多任务学习，没有标签数据时类似self-taught learning setting
 
-2) transductive transfer learning：Ds!=Dt，Ts=Tt，目标域无标签，源域有标签，具体分两种，特征空间不同，或特征空间相同但边缘分布不同(域适应domain adaptation)
+2) transductive transfer learning：Ds!=Dt，Ts=Tt，目标域无标签，源域有标签，具体分两种，特征空间不同，或特征空间相同但边缘分布不同(类似域适应domain adaptation)
 
 3) unsupervised transfer learning：Ts!=Tt，源域和目标域都没有标签，
 
