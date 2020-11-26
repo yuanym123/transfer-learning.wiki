@@ -44,18 +44,18 @@ task不同情况：标签空间不同；条件分布不同
 ## 5.approach
 ### inductive transfer learning
 
-1) instance approach: TrAdaBoost，源域和目标域的特征空间和标签空间相同，数据分布不同
+1) instance approach: TrAdaBoost，源域和目标域的特征空间和标签空间相同，数据分布不同，MsTrAdaBoost(多源域)
 
-2) feature approach：稀疏特征学习，流式学习。FAM(非对称映射)，SFA(对称边缘分布对齐)，TCNN(对称映射)
+2) feature approach：稀疏特征学习，流式学习。FAM(非对称映射)，SFA(对称边缘分布对齐)，TCNN(对称映射)，CoCC(文本分类，特征聚类)
 
-3) parameter approach：正则化框架，分层贝叶斯框架，将多任务学习方法修改loss权重参数应用(扩大目标域loss的权重，减少其他的loss权重)。CP-MDA(对齐条件分布)，MMKT(多源域)
+3) parameter approach：正则化框架，分层贝叶斯框架，将多任务学习方法修改loss权重参数应用(扩大目标域loss的权重，减少其他的loss权重)。CP-MDA(对齐条件分布)，MMKT(多源域)，DAM(多源域)
 
 4) relational approach：TAMAR(利用马尔可夫网络MLN传递知识。是一个两阶段算法。第一步，基于加权伪对数似然度量（WPLL），构造从源MLN到目标域的映射。第二步，通过FORTE算法对目标域中的映射结构进行修正。修改后的MLN可用作目标领域中进行推理或推理的关系模型)
 ### transductive transfer learning
 
-1) instance approach：基于重要性采样，利用Ps(X)/Pt(X)假期，KMM，KLIEP
+1) instance approach：基于重要性采样，利用Ps(X)/Pt(X)假期，KMM，KLIEP，2SW-MDA(多源域)
 
-2) feature approach：SCL，DTMKL(非对称映射)，JDA(非对称联合分布对齐)，ARTL(非对称联合分布对齐)，TCA(对称边缘分布对齐)，SDA(对称边缘分布对齐)，GFK(对称边缘分布对齐)，DCP(对称边缘分布对齐)
+2) feature approach：SCL，DTMKL(非对称映射)，JDA(非对称联合分布对齐)，ARTL(非对称联合分布对齐)，TCA(对称边缘分布对齐)，SDA(对称边缘分布对齐)，GFK(对称边缘分布对齐)，DCP(对称边缘分布对齐)，STC(特征聚类)，SA(子空间对齐，对称映射)，CORAL(对齐二阶统计特征来构造源特征的转换矩阵)，SFA(用于情感分析)
 
 3) parameter approach：DSM(多源域，负迁移)
 
